@@ -40,20 +40,32 @@ void sum_odds() {
     (void)acc;
 }
 
+void shift_right() {
+    unsigned int n = 256u;
+    unsigned int shifted = n >> 3;
+    (void)shifted;
+}
+
+void pick_max() {
+    int a = 17, b = 42, c = 8;
+    int m = a;
+    if (b > m) m = b;
+    if (c > m) m = c;
+    (void)m;
+}
+
 extern "C" int calm_marble();
-extern "C" void subtle_thicket();
-extern "C" void cedar_haven();
-extern "C" void misty_boulder();
-extern "C" void cobalt_grove();
+extern "C" void subtle_cove();
+extern "C" void calm_fjord();
 
 int main() {
     sum_pair();
     sort_small();
     greatest_divisor();
     sum_odds();
-    subtle_thicket();
-    cedar_haven();
-    misty_boulder();
-    cobalt_grove();
+    shift_right();
+    pick_max();
+    subtle_cove();
+    calm_fjord();
     return calm_marble();
 }
